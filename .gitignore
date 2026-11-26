@@ -1,0 +1,4 @@
+.workbuddy-ai/
+desktop_subtitle_config.json
+__pycache__/
+*.py[cod]
